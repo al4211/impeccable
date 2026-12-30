@@ -1,6 +1,6 @@
 # Repository Guidelines
 
-> **Multi-repo scope:** These repository rules (branching, `bun run build`, Rust/Cargo checks, upstream issue-first PR policy, and `AI_PR_NOTICE.txt`) apply **only** when modifying `impeccable` itself. When this repository is attached to another project (e.g. `pto-by-site`, `pto-moodle`, `fil-claude-skills`) as a skill library, do **not** apply `impeccable` repo rules to the host project — use the exported `.agents/skills/impeccable` skill as design director according to the host project's own rules.
+> **Multi-repo scope:** These repository rules (branching, `bun run build`, Rust/Cargo checks, upstream issue-first PR policy, and `AI_PR_NOTICE.txt`) apply **only** when modifying `impeccable` itself. When this repository is attached to another project (e.g. `pto-by-site`, `pto-moodle`, `fil-claude-skills`) as a skill library, do **not** apply `impeccable` repo rules to the host project — use the exported `.agents/skills/impeccable` skill as the primary design director (taking precedence over the built-in `web-app-development` skill) according to the host project's own rules.
 
 **Branches.** There is one branch, `main`. Branch from it and open every pull request against it. Merging to `main` publishes nothing by itself: users install the generated copies (`plugin/` and the harness folders, see below), and those change only in a skill release pull request. The engine and the CLI reach users only through their release tags and `npm publish`.
 
